@@ -1,0 +1,21 @@
+{
+    "name": "iptv-auto-checkin",
+    "version": "1.0.0",
+    "description": "IPTV自动签到GitHub Action",
+    "type": "module",
+    "main": "checkin.js",
+    "scripts": {
+      "start": "node checkin.js",
+      "test": "echo \"No tests specified\""
+    },
+    "dependencies": {
+      "axios": "^1.6.0",
+      "nodemailer": "^7.0.13"
+    },
+    "engines": {
+      "node": ">=16.0.0"
+    },
+    "keywords": ["iptv", "checkin", "automation"],
+    "author": "Your Name",
+    "license": "MIT"
+  }
