@@ -1,9 +1,9 @@
 name: IPTV Auto Checkin
 
 on:
-  # 1. 定时执行（每天UTC时间0点执行，即北京时间8点）
+  # 1. 定时执行（每天UTC时间16:01点执行，即北京时间0:01点）
   schedule:
-    - cron: '0 0 * * *'  # 每天UTC 0点
+    - cron: 1 16 * * *
   
   # 2. 手动触发
   workflow_dispatch:
